@@ -38,3 +38,5 @@
 lost_nd_xxx（ろすえん）
 ＠連絡先
 https://lnx.flop.jp/form/postmail.html
+
+※シェルは第三者（じる様「白衣のエルフver.はっきりまゆ」）の素材です。再配布はできません。
