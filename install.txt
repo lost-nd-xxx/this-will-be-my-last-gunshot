@@ -1,0 +1,5 @@
+charset, Shift_JIS
+type,ghost
+name,LastGunshot
+directory,this-will-be-my-last-gunshot
+refresh,0

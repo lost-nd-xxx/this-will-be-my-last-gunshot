@@ -1,0 +1,12 @@
+charset,Shift_JIS
+
+craftman,lost_nd_xxx
+
+name,LastGunshot
+type,ghost
+
+sakura.name,Å°Å°Å°
+kero.name,-
+
+shiori,satori.dll
+icon,lg.ico
