@@ -1,9 +1,10 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 craftman,jill
 id,20180120Free003hakui02
-name,”’ˆß‚ÌƒGƒ‹ƒtver.‚Í‚Á‚«‚è‚Ü‚ä
+name,ç™½è¡£ã®ã‚¨ãƒ«ãƒ•ver.ã¯ã£ãã‚Šã¾ã‚†
 type,shell
-craftmanw,‚¶‚é
+craftmanw,ã˜ã‚‹
 craftmanurl,http://littlerainy.net/
 
 sakura.seriko.alignmenttodesktop,bottom
@@ -27,18 +28,18 @@ menu.sidebar.alignment,bottom
 
 
 
-sakura.bindoption.group,ƒAƒNƒZ,multiple
-sakura.bindgroup400.name,ƒAƒNƒZ,¨ü‚èA
-sakura.bindgroup401.name,ƒAƒNƒZ,¨ü‚èB
+sakura.bindoption.group,ã‚¢ã‚¯ã‚»,multiple
+sakura.bindgroup400.name,ã‚¢ã‚¯ã‚»,è€³é£¾ã‚ŠA
+sakura.bindgroup401.name,ã‚¢ã‚¯ã‚»,è€³é£¾ã‚ŠB
 
-sakura.bindoption.group,’Ç‰Á”¯
-sakura.bindgroup399.name,’Ç‰Á”¯,O‚Â•Ò‚İ
+sakura.bindoption.group,è¿½åŠ é«ª
+sakura.bindgroup399.name,è¿½åŠ é«ª,ä¸‰ã¤ç·¨ã¿
 
-sakura.bindoption.group,’Ç‰Á”¯—p
-sakura.bindgroup403.name,’Ç‰Á”¯—p,O‚Â•Ò‚İ—pƒŠƒ{ƒ“
+sakura.bindoption.group,è¿½åŠ é«ªç”¨
+sakura.bindgroup403.name,è¿½åŠ é«ªç”¨,ä¸‰ã¤ç·¨ã¿ç”¨ãƒªãƒœãƒ³
 
-sakura.bindoption.group,”¯ƒAƒ^ƒbƒ`ƒƒ“ƒg,mustselect
-sakura.bindgroup4.name,”¯ƒAƒ^ƒbƒ`ƒƒ“ƒg,”¯’Ç‰Á
+sakura.bindoption.group,é«ªã‚¢ã‚¿ãƒƒãƒãƒ¡ãƒ³ãƒˆ,mustselect
+sakura.bindgroup4.name,é«ªã‚¢ã‚¿ãƒƒãƒãƒ¡ãƒ³ãƒˆ,é«ªè¿½åŠ 
 sakura.bindgroup4.default,1
 
 

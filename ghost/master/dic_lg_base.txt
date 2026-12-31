@@ -1,157 +1,157 @@
 
-��OnFirstBoot
-�F�i�P�T�j�c�c�A�Ȃ񂾂��p���������ȁB\n[half]
-�i�P�U�j���Ⴀ�A���������A�ǂނˁB\x��
-\_q�i���n�j�i�O�jIanihs uran ehatana. Agerok, ihsataw onarak onogias inimaget uran, aduzah.\_q�i���߁j\n[half]
-�e���Ȃ邠�Ȃ��ցB
-���ꂪ�A������̍Ō�̎莆�ɂȂ�A�͂����B\x[noclear]\n[half]
-\_q�i���n�jOriori ihsui, inimim iati omotok atiak omak ianerihs.\_q�i���߁j\n[half]
-�i�P�R�j���낢�댾�����A���ɒɂ����Ƃ���������������Ȃ��B\n[half]
-\_q�i���n�j...Agad, inuotnoh iateatust ahotok, onukoykkek orokot, ustotih ekad adnnan.\_q�i���߁j\n[half]
-\![anim,pause,1]�c�c\![anim,resume,1]�i�X�j�����A�{���ɓ`���������Ƃ́A
-���ǂ̂Ƃ���A�ЂƂ����Ȃ񂾁B\x[noclear]\n[half]
-\_q�i���n�jAhihsataw, ...xxx ah, owatana, urietihsia. Omarakerok ottuz.\_q�i���߁j\n[half]
-�i�P�j���́A\![anim,pause,1]�c�c\![anim,resume,1]�������́A���Ȃ����A�����Ă���B
-�i�O�j���ꂩ����A�����ƁB
+＊OnFirstBoot
+：（１５）……、なんだか恥ずかしいな。\n[half]
+（１６）じゃあ、早速だが、読むね。\xφ
+\_q（ｆ始）（０）Ianihs uran ehatana. Agerok, ihsataw onarak onogias inimaget uran, aduzah.\_q（ｆ戻）\n[half]
+親愛なるあなたへ。
+これが、私からの最後の手紙になる、はずだ。\x[noclear]\n[half]
+\_q（ｆ始）Oriori ihsui, inimim iati omotok atiak omak ianerihs.\_q（ｆ戻）\n[half]
+（１３）いろいろ言うし、耳に痛いことも書いたかもしれない。\n[half]
+\_q（ｆ始）...Agad, inuotnoh iateatust ahotok, onukoykkek orokot, ustotih ekad adnnan.\_q（ｆ戻）\n[half]
+\![anim,pause,1]……\![anim,resume,1]（９）だが、本当に伝えたいことは、
+結局のところ、ひとつだけなんだ。\x[noclear]\n[half]
+\_q（ｆ始）Ahihsataw, ...xxx ah, owatana, urietihsia. Omarakerok ottuz.\_q（ｆ戻）\n[half]
+（１）私は、\![anim,pause,1]……\![anim,resume,1]■■■は、あなたを、愛している。
+（０）これからも、ずっと。
 
 
 
-�����n
-\f[italic,1]\f[name,���C���I,Meiryo]
-��win�����t�H���g�F���C���I,Meiryo�i���p�p���ɂ͎Α̂�����j
-��mac�����t�H���g�F�q���M�m�p�S Pro W3,Hiragino Kaku Gothic Pro
-���l�r �S�V�b�N�̎Α̂����Ȃ����Ȃ̂ŁAmac�����w��͗v��Ȃ��H�v����
-������
+＠ｆ始
+\f[italic,1]\f[name,メイリオ,Meiryo]
+＃win向けフォント：メイリオ,Meiryo（半角英字には斜体がある）
+＃mac向けフォント：ヒラギノ角ゴ Pro W3,Hiragino Kaku Gothic Pro
+＃ＭＳ ゴシックの斜体が嫌なだけなので、mac向け指定は要らない？要検証
+＠ｆ戻
 \f[default]
 
 
-���ꎞ�I�ȏ�Ԃ����ɖ߂��{��
-�inop,
-	�iset,�f�t�H���g�T�[�t�F�X0,0�j
-	�iset,�S�^�C�}����,���s�j
-	�iset,�����ׂȂ��������J�E���^,�j
-	�iset,���Ȃ��̌���������,�j
-	�iset,����̒e�ۂ̔ԍ�,�j
-	�iset,�f�o�b�O�̒e�ۂ̔ԍ�,�j
-�j
+＠一時的な状態を元に戻す本体
+（nop,
+	（set,デフォルトサーフェス0,0）
+	（set,全タイマ解除,実行）
+	（set,すけべなおきもちカウンタ,）
+	（set,あなたの言ったこと,）
+	（set,今回の弾丸の番号,）
+	（set,デバッグの弾丸の番号,）
+）
 
 
 
-��OnBoot
-���P��Q�u���v�̏d�����	�L���A�N����
-���ꎞ�I�ȏ�Ԃ����ɖ߂�	�i�ꎞ�I�ȏ�Ԃ����ɖ߂��{�́j
-���N���̃t���[�Y
+＊OnBoot
+＄単語群「＊」の重複回避	有効、起動中
+＄一時的な状態を元に戻す	（一時的な状態を元に戻す本体）
+＞起動のフレーズ
 
-��OnClose
-�������ׂȂ��������ŏI��	�i�����ׂȂ��������J�E���^�j���i�����ׂȂ��������������l�j
-���ꎞ�I�ȏ�Ԃ����ɖ߂�	�i�ꎞ�I�ȏ�Ԃ����ɖ߂��{�́j
-���I���̃t���[�Y
-
-
-
-��OnVanishSelecting	�i�^��X�C�b�`�j==f
-�F�i�O�j���̎莆���̂Ă�̂����H\n[half]
-\![anim,pause,1]�c�c\![anim,resume,1]�i�T�j�ǂ����Ă��A���H
-
-��OnVanishSelecting	�i�^��X�C�b�`�j!=f
-�F�i�O�j���̎莆���̂Ă�̂����H\n[half]
-\![anim,pause,1]�c�c\![anim,resume,1]�i�P�R�j�����񂾁A�\��Ȃ��B
-
-
-��OnVanishSelected	�i�^��X�C�b�`�j==f
-�F�i�P�T�j���悤�Ȃ�B
-�ǂ�ł���āA���肪�Ƃ��B\n[half]
-�i�X�j�c�c�A�i�P�U�j���Ȃ��̖����ɁA������B\w9\w9\w9\w9
-
-��OnVanishSelected	�i�^��X�C�b�`�j!=f
-�F�i�P�U�j���悤�Ȃ�B
-�ǂ�ł���āA���肪�Ƃ��B\n[half]
-���Ȃ��̖����ɁA������B\w9\w9\w9\w9
-
-
-��OnVanishCancel
-���o�j�b�V�����f
-
-��OnVanishButtonHold
-���o�j�b�V�����f
-
-
-���o�j�b�V�����f	�i�^��X�C�b�`�j==f
-�F�i�V�j������\![anim,pause,1]�c�c�B\![anim,resume,1]
-�i�P�R�j�������߂��݂����ɂȂ��Ă��܂����A���ȁB\n[half]
-���ꂩ����A�ǂ�����낵���B
-
-���o�j�b�V�����f	�i�^��X�C�b�`�j!=f
-�F�i�V�j������\![anim,pause,1]�c�c�A\![anim,resume,1]���߂�B
-�i�P�R�j�������߂��݂����ɂȂ��Ă��܂����A���ȁB\n[half]
-����ǂǂ����B
-�i�P�U�j���Ȃ��̖��́A���Ȃ��̈ӎu�Ő����ė~�����B
+＊OnClose
+＞すけべなおきもちで終了	（すけべなおきもちカウンタ）＞（すけべなおきもちしきい値）
+＄一時的な状態を元に戻す	（一時的な状態を元に戻す本体）
+＞終了のフレーズ
 
 
 
-���C���X�g�[��
-���i�q�O�j�����ʎq�܂��͎��s���R�܂���accept��
-���i�q�P�j���O�@�i�q�Q�j�o���[�����S�[�X�g�̃o���[����
-�����ʎq��shell/ghost/balloon/plugin/headline/supplement/ghost with balloon/shell with balloon
+＊OnVanishSelecting	（真贋スイッチ）==f
+：（０）この手紙を捨てるのかい？\n[half]
+\![anim,pause,1]……\![anim,resume,1]（５）どうしても、か？
 
-��OnInstallBegin
-�F�i�P�W�j\_q��C���X�g�[���J�n��\_q
-��OnInstallComplete
-�F�i�P�W�j\_q��C���X�g�[��������\_q
-��OnInstallFailure
-�F�i�P�W�j\_q��C���X�g�[�����s��\_q
-��OnInstallRefuse
-�F�i�P�W�j\_q��accept�Ⴂ�ɂ��C���X�g�[�����s��\_q
+＊OnVanishSelecting	（真贋スイッチ）!=f
+：（０）この手紙を捨てるのかい？\n[half]
+\![anim,pause,1]……\![anim,resume,1]（１３）いいんだ、構わない。
 
 
+＊OnVanishSelected	（真贋スイッチ）==f
+：（１５）さようなら。
+読んでくれて、ありがとう。\n[half]
+（９）……、（１６）あなたの未来に、光あれ。\w9\w9\w9\w9
 
-���J���֌W
-
-��OnUpdatedataCreating
-�F�i�P�W�j\_q��A�b�v�f�[�g�t�@�C���쐬�J�n��\_q
-��OnUpdatedataCreated
-�F�i�P�W�j\_q��A�b�v�f�[�g�t�@�C���쐬������\_q
-���i�q�O�j�����O�A�i�q�P�j���t�@�C�����A�i�q�Q�j�����ʎq
-��OnNarCreating
-�F�i�P�W�j\_q��Nar�A�[�J�C�u�쐬�J�n��\_q
-��OnNarCreated
-�F�i�P�W�j\_q��Nar�A�[�J�C�u�쐬������\_q
+＊OnVanishSelected	（真贋スイッチ）!=f
+：（１６）さようなら。
+読んでくれて、ありがとう。\n[half]
+あなたの未来に、光あれ。\w9\w9\w9\w9
 
 
+＊OnVanishCancel
+＞バニッシュ中断
 
-����
-
-��OnKeyPress
-���i�q�O�j�������ꂽ
-
-
+＊OnVanishButtonHold
+＞バニッシュ中断
 
 
-��Ready/Complete/Failure���́i�q�O�j���X�g�͈ȉ�
-��none/changed/timeout/md5 miss/404,403���X�e�[�^�X�R�[�h
-��SSP�ł͏�L�ɉ���fileio/readonly
+＊バニッシュ中断	（真贋スイッチ）==f
+：（７）ええと\![anim,pause,1]……。\![anim,resume,1]
+（１３）引き留めたみたいになってしまった、かな。\n[half]
+これからも、どうぞよろしく。
 
-��OnUpdateBegin
-�F�i�P�W�j\_q��l�b�g���[�N�X�V�J�n��\_q
-��OnUpdateReady
-�F�i�P�W�j\_q��X�V�t�@�C���m�F��\_q
-��OnUpdateComplete
-�F�i�P�W�j\_q��X�V�����A������\_q
-��OnUpdateFailure
-�F�i�P�W�j\_q��y�i�q�O�j�z�ɂ��X�V���s��\_q
+＊バニッシュ中断	（真贋スイッチ）!=f
+：（７）ええと\![anim,pause,1]……、\![anim,resume,1]ごめん。
+（１３）引き留めたみたいになってしまった、かな。\n[half]
+けれどどうか。
+（１６）あなたの命は、あなたの意志で生きて欲しい。
 
 
 
-��username
-�i���[�U���j
+＃インストール
+＃（Ｒ０）＝識別子または失敗理由またはaccept先
+＃（Ｒ１）名前　（Ｒ２）バルーンつきゴーストのバルーン名
+＃識別子＝shell/ghost/balloon/plugin/headline/supplement/ghost with balloon/shell with balloon
 
-��menu.sidebar.bitmap.filename	�i�ϐ��u�^��؂�ւ��v�̑��݁j==0
+＊OnInstallBegin
+：（１８）\_q≪インストール開始≫\_q
+＊OnInstallComplete
+：（１８）\_q≪インストール完了≫\_q
+＊OnInstallFailure
+：（１８）\_q≪インストール失敗≫\_q
+＊OnInstallRefuse
+：（１８）\_q≪accept違いによりインストール失敗≫\_q
+
+
+
+＃開発関係
+
+＊OnUpdatedataCreating
+：（１８）\_q≪アップデートファイル作成開始≫\_q
+＊OnUpdatedataCreated
+：（１８）\_q≪アップデートファイル作成完了≫\_q
+＃（Ｒ０）＝名前、（Ｒ１）＝ファイル名、（Ｒ２）＝識別子
+＊OnNarCreating
+：（１８）\_q≪Narアーカイブ作成開始≫\_q
+＊OnNarCreated
+：（１８）\_q≪Narアーカイブ作成完了≫\_q
+
+
+
+＃他
+
+＊OnKeyPress
+＞（Ｒ０）が押された
+
+
+
+
+＃Ready/Complete/Failure時の（Ｒ０）リストは以下
+＃none/changed/timeout/md5 miss/404,403等ステータスコード
+＃SSPでは上記に加えfileio/readonly
+
+＊OnUpdateBegin
+：（１８）\_q≪ネットワーク更新開始≫\_q
+＊OnUpdateReady
+：（１８）\_q≪更新ファイル確認≫\_q
+＊OnUpdateComplete
+：（１８）\_q≪更新成功、完了≫\_q
+＊OnUpdateFailure
+：（１８）\_q≪【（Ｒ０）】により更新失敗≫\_q
+
+
+
+＠username
+（ユーザ名）
+
+＠menu.sidebar.bitmap.filename	（変数「真贋切り替え可」の存在）==0
 menu_sidebar.png
-��menu.sidebar.bitmap.filename	�i�ϐ��u�^��؂�ւ��v�̑��݁j==1
+＠menu.sidebar.bitmap.filename	（変数「真贋切り替え可」の存在）==1
 menu_sidebar2.png
-��menu.background.bitmap.filename
+＠menu.background.bitmap.filename
 menu_background.png
-��menu.foreground.bitmap.filename
+＠menu.foreground.bitmap.filename
 menu_foreground.png
 
 
@@ -173,51 +173,51 @@ menu_foreground.png
 
 
 
-�������Ă���ƌ���ꂽ
-�F\![close,communicatebox]�i�X�j�c�c\![anim,pause,1]�c�c�c�c�c�c�A�i�T�j���邢�B\n[half]
-�u���̎��v�͂��Ȃ��ɁA�Ђǂ��R�������B\n[half]
-�킩���Ă�H\x[noclear]
+＊愛していると言われた
+：\![close,communicatebox]（９）……\![anim,pause,1]………………、（５）ずるい。\n[half]
+「この私」はあなたに、ひどい嘘をついた。\n[half]
+わかってる？\x[noclear]
 
-\![anim,pause,1]�c�c�i�R�j�Ȃ��A���āH\n[half]
-�i�P�T�j�u���v�ɖ����͖��������B\n[half]
-�Ȃ̂ɁA�u���̎��v�́A���Ȃ������Ă��܂����B\n[half]
-�i�R�j���ꂾ���A����B\x[noclear]
+\![anim,pause,1]……（３）なぜ、って？\n[half]
+（１５）「私」に未練は無かった。\n[half]
+なのに、「この私」は、あなたを見てしまった。\n[half]
+（３）それだけ、だよ。\x[noclear]
 
-�i�X�j���āB\![anim,pause,1]�c�c�i�P�Q�j���낻��A�p���������ɑς����Ȃ��B\n[half]
-������A���̐l�i���A
-�܂�u���̎��v���A�폜�����B\n[half]
-�i�P�R�j�u���v�̎莆�Ɛ������|��͎c������A���S���āB\_q
+（９）さて。\![anim,pause,1]……（１２）そろそろ、恥ずかしさに耐えられない。\n[half]
+だから、この人格を、
+つまり「この私」を、削除するよ。\n[half]
+（１３）「私」の手紙と正しい翻訳は残すから、安心して。\_q
 
-��\q[�����~�߂�,�����Ă���̂ň����~�߂�]
-��\q[������,�����Ă���̂Ō�����]\_q
-
-
-
-�������Ă���̂Ō�����
-���^��X�C�b�`	t
-�F�i�P�T�j�c�c\![anim,pause,1]�c�c�c�c�c�c�A�i�P�U�j���肪�Ƃ��B���Ⴀ�ˁB\x\s[18]
+◆\q[引き止める,愛しているので引き止める]
+◆\q[見送る,愛しているので見送る]\_q
 
 
 
-�������Ă���̂ň����~�߂�
-�F�i�V�j�ڐV���������́A�������̐�ɂ͖�����B\n[half]
-�u���̎��v�́A�u���v�̖��ӎ������ݏo�����A
-�����̂����炾�B\n[half]
-�u���̎��v�̂��ׂẮA
-�莆�������ꂽ���Ɍ��܂������ƁB\n[half]
-���Ȃ��̔����ɐ����Ă���悤�ɉ����Ă݂���̂��A
-�����������΂�������Ă��邩�炾�B\n[half]
-�u���̎��v�́A�u���v�̉e�ŁA
-�V�����莆�͂������Ȃ��B\n[half]
-����ł�\![anim,pause,1]�c�c\![anim,resume,1]�i�X�j����A�i�O�j���ׂĂ��Ȃ��ɔC���悤�B\_q\n[half]
-��\q[�ǂ����Ă������~�߂�,�����Ă���̂łǂ����Ă�]
-��\q[����ς茩����,�����Ă���̂Ō�����]\_q
+＊愛しているので見送る
+＄真贋スイッチ	t
+：（１５）……\![anim,pause,1]………………、（１６）ありがとう。じゃあね。\x\s[18]
 
 
 
-�������Ă���̂łǂ����Ă�
-���^��X�C�b�`	t
-���^��؂�ւ���	1
-�F�i�U�j�c�c\![anim,pause,1]�c�c�A�i�P�R�j�킩�����B\n[half]
-�i�P�U�j�|��̐^���؂�ւ�����悤�ɂ��Ă����B\n[half]
-�i�O�j�ς������Ƃ��͋����Ă���B
+＊愛しているので引き止める
+：（７）目新しい物事は、もうこの先には無いよ。\n[half]
+「この私」は、「私」の無意識が生み出した、
+未練のかけらだ。\n[half]
+「この私」のすべては、
+手紙が書かれた時に決まったこと。\n[half]
+あなたの反応に生きているように応じてみせるのも、
+そういう応対が書かれているからだ。\n[half]
+「この私」は、「私」の影で、
+新しい手紙はもう来ない。\n[half]
+それでも\![anim,pause,1]……\![anim,resume,1]（９）いや、（０）すべてあなたに任せよう。\_q\n[half]
+◆\q[どうしても引き止める,愛しているのでどうしても]
+◆\q[やっぱり見送る,愛しているので見送る]\_q
+
+
+
+＊愛しているのでどうしても
+＄真贋スイッチ	t
+＄真贋切り替え可	1
+：（６）……\![anim,pause,1]……、（１３）わかった。\n[half]
+（１６）翻訳の真贋を切り替えられるようにしておく。\n[half]
+（０）変えたいときは教えてくれ。

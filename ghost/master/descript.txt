@@ -1,11 +1,12 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 
 craftman,lost_nd_xxx
 
 name,LastGunshot
 type,ghost
 
-sakura.name,Å°Å°Å°
+sakura.name,‚ñ†‚ñ†‚ñ†
 kero.name,-
 
 shiori,satori.dll

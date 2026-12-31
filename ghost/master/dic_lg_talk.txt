@@ -1,457 +1,457 @@
-��d�������ꂽ
-���f�o�b�O�X�C�b�`
+＊dが押された
+＞デバッグスイッチ
 
-���ʂ��ԍ����Ɋm�F�ł���
-���f�o�b�O�X�C�b�`	�i�ϐ��u�^��؂�ւ��v�̑��݁j==1
-���f�o�b�O�̒e�ۂ̔ԍ�	�iwhen,�i�ϐ��u�f�o�b�O�̒e�ۂ̔ԍ��v�̑��݁j==1,�i�f�o�b�O�̒e�ۂ̔ԍ��j,0�j
-���f�o�b�O�̒e�ۂ̔ԍ����iwhenlist,�i�f�o�b�O�̒e�ۂ̔ԍ��j,>=30,1,==0,1,>=1,�icalc,�i�f�o�b�O�̒e�ۂ̔ԍ��j+1�j,error�j
-���f�o�b�O�̒e�ۂ̔ԍ�	�isprintf,%03d,�i�f�o�b�O�̒e�ۂ̔ԍ��j�j
-�F\_q\b[2]\f[bold,1]�y�����z�i���߁j
-�i�i�f�o�b�O�̒e�ۂ̔ԍ��jx�j
+＃通し番号順に確認できる
+＊デバッグスイッチ	（変数「真贋切り替え可」の存在）==1
+＄デバッグの弾丸の番号	（when,（変数「デバッグの弾丸の番号」の存在）==1,（デバッグの弾丸の番号）,0）
+＄デバッグの弾丸の番号＝（whenlist,（デバッグの弾丸の番号）,>=30,1,==0,1,>=1,（calc,（デバッグの弾丸の番号）+1）,error）
+＄デバッグの弾丸の番号	（sprintf,%03d,（デバッグの弾丸の番号））
+：\_q\b[2]\f[bold,1]【原文】（ｆ戻）
+（（デバッグの弾丸の番号）x）
 ----------------
-\f[bold,1]�y�^��z�i���߁j
-�i�i�f�o�b�O�̒e�ۂ̔ԍ��jt�j
+\f[bold,1]【真作】（ｆ戻）
+（（デバッグの弾丸の番号）t）
 ----------------
-\f[bold,1]�y���z�i���߁j
-�i�i�f�o�b�O�̒e�ۂ̔ԍ��jf�j\_q
+\f[bold,1]【贋作】（ｆ戻）
+（（デバッグの弾丸の番号）f）\_q
 
 
 
-��t�������ꂽ
-��OnTalk
+＊tが押された
+＞OnTalk
 
-��OnTalk
-���i�q�P�j	�i�q�O�j
-�������ׂȂ��������g�[�N����	�i�����ׂȂ��������J�E���^�j���i�����ׂȂ��������������l�j
-���e�ۃ��[���b�g
-
-
-
-���e�ۃ��[���b�g	�i�^��X�C�b�`�j!=h
-������̒e�ۂ̔ԍ�	�i����1�`30�j
-������̒e�ۂ̔ԍ�	�isprintf,%03d,�i����̒e�ۂ̔ԍ��j�j
-�F\_q�i���n�j�i�i����̒e�ۂ̔ԍ��jx�j�i���߁j\_q\n[half]
-�i�i����̒e�ۂ̔ԍ��j�i�^��X�C�b�`�j�j
+＊OnTalk
+＞（Ｒ１）	（Ｒ０）
+＞すけべなおきもちトークだよ	（すけべなおきもちカウンタ）＞（すけべなおきもちしきい値）
+＞弾丸ルーレット
 
 
 
-���e�ۃ��[���b�g	�i�^��X�C�b�`�j==h
-������̒e�ۂ̔ԍ�	�i����1�`30�j
-������̒e�ۂ̔ԍ�	�isprintf,%03d,�i����̒e�ۂ̔ԍ��j�j
-�F\_q\f[bold,1]�y�^��z�i���߁j
-�i�i����̒e�ۂ̔ԍ��jt�j
+＊弾丸ルーレット	（真贋スイッチ）!=h
+＄今回の弾丸の番号	（乱数1～30）
+＄今回の弾丸の番号	（sprintf,%03d,（今回の弾丸の番号））
+：\_q（ｆ始）（（今回の弾丸の番号）x）（ｆ戻）\_q\n[half]
+（（今回の弾丸の番号）（真贋スイッチ））
+
+
+
+＊弾丸ルーレット	（真贋スイッチ）==h
+＄今回の弾丸の番号	（乱数1～30）
+＄今回の弾丸の番号	（sprintf,%03d,（今回の弾丸の番号））
+：\_q\f[bold,1]【真作】（ｆ戻）
+（（今回の弾丸の番号）t）
 ----------------
-\f[bold,1]�y���z�i���߁j
-�i�i����̒e�ۂ̔ԍ��jf�j\_q
+\f[bold,1]【贋作】（ｆ戻）
+（（今回の弾丸の番号）f）\_q
 
 
 
-�������ׂȂ��������g�[�N����
-�F�i�����ׂȂ��������g�[�N�j
+＊すけべなおきもちトークだよ
+：（すけべなおきもちトーク）
 
-�������ׂȂ��������g�[�N
-�i�P�O�V�j�c�c\![anim,pause,1]�c�c�B
-�i�P�O�V�j�c�c\![anim,pause,1]�c�c�c�c�B
-�i�P�O�V�j�c�c\![anim,pause,1]�c�c�c�c�c�c�B
+＠すけべなおきもちトーク
+（１０７）……\![anim,pause,1]……。
+（１０７）……\![anim,pause,1]…………。
+（１０７）……\![anim,pause,1]………………。
 
 
 
-��001x
+＠001x
 Etas. Iadnoh ah, ohsias in etti attamihs arak en...
 
-��001t
-�i�X�j���āB�i�P�T�j�{��́A�ŏ��Ɍ����Ă��܂��������\![anim,pause,1]�c�c�B
+＠001t
+（９）さて。（１５）本題は、最初に言ってしまったからね\![anim,pause,1]……。
 
-��001f
-�i�X�j���āB��������H\n\n[half]��
-�i�P�T�j���Ȃ��͉�������������\![anim,pause,1]�c�c�B
+＠001f
+（９）さて。何をする？\n\n[half]φ
+（１５）あなたは何がしたいかな\![anim,pause,1]……。
 
 
 
-��002x
+＠002x
 Otogoko inirakab omonuran, irama ianukihseru ihsuorad...
 
-��002t
-�i�P�T�j�������΂���ɂȂ�̂��A���܂�������Ȃ����낤��\![anim,pause,1]�c�c�B
+＠002t
+（１５）お小言ばかりになるのも、あまり嬉しくないだろうし\![anim,pause,1]……。
 
-��002f
-�i�P�T�j�������΂���Ȃ̂́A���̈����Ȃ���\![anim,pause,1]�c�c�B
+＠002f
+（１５）お小言ばかりなのは、私の悪い癖だね\![anim,pause,1]……。
 
 
 
-��003x
+＠003x
 Onihsataw owotok, aberekaterusaw iieterusaw. Oderek, agatana atieterasia ahotok, edianerusaw.
 
-��003t
-�i�O�j���̂��Ƃ��A�Y�ꂽ����ΖY��Ă����B\n\n[half]��
-�i�P�j����ǁA���Ȃ���������Ă������Ƃ́A�Y��Ȃ��ŁB
+＠003t
+（０）私のことを、忘れたければ忘れていい。\n\n[half]φ
+（１）けれど、あなたが愛されていたことは、忘れないで。
 
-��003f
-�i�O�j���̂��ƁA�ǂ����Y��Ȃ��ŁB\n\n[half]��
-�i�P�j���Ȃ��������Ă���B�����ƁA�����ƁB
+＠003f
+（０）私のこと、どうか忘れないで。\n\n[half]φ
+（１）あなたを愛している。ずっと、ずっと。
 
 
 
-��004x
+＠004x
 Annod edihcatak ettad, owihsataw ettakust oyii. Agatana ukietiki aranemat.
 
-��004t
-�i�O�j�ǂ�Ȍ`�ł����āA�����g���Ă�����B\n\n[half]��
-���Ȃ��������Ă������߂Ȃ�B
+＠004t
+（０）どんな形でだって、私を使っていいよ。\n\n[half]φ
+あなたが生きていくためなら。
 
-��004f
-�i�O�j���́A���Ȃ��Ƌ��ɂ����B\n\n[half]��
-�����x����B
+＠004f
+（０）私は、あなたと共にあるよ。\n\n[half]φ
+私が支える。
 
 
 
-��005x
+＠005x
 Omatana akusti, eharihcok onuruk uorad. Akuod, oniakuok inuoyian.
 
-��005t
-�i�X�j���Ȃ��������A������֗���̂��낤�B\n\n[half]��
-�i�P�U�j�ǂ����A����̂Ȃ��悤�ɁB
+＠005t
+（９）あなたもいつか、こちらへ来るのだろう。\n\n[half]φ
+（１６）どうか、後悔のないように。
 
-��005f
-�i�X�j���Ȃ��������A������֗���̂��낤�B\n\n[half]��
-�i�P�R�j�ǂ����A�K���Ȑ��U���B
+＠005f
+（９）あなたもいつか、こちらへ来るのだろう。\n\n[half]φ
+（１３）どうか、幸せな生涯を。
 
 
 
-��006x
+＠006x
 Oriori enatta. Ahihsataw, esawaihs oyattad.
 
-��006t
-�i�O�j�F�X�������ˁB�i�P�j���́A�K����������B
+＠006t
+（０）色々あったね。（１）私は、幸せだったよ。
 
-��006f
-�i�O�j�F�X�������ˁB�i�P�j���́A�K������B
+＠006f
+（０）色々あったね。（１）私は、幸せだよ。
 
 
 
-��007x
+＠007x
 Ottik omarakerok, iarust ahotok ura. Agatana oweros urerareokiron ot, ahihsataw uriettihs. Uriettihs ot iietti iarug, nihsukak urietihs.
 
-��007t
-�i�V�j�����Ƃ��ꂩ����A�h�����Ƃ͂���B\n\n[half]��
-�i�P�j���Ȃ�����������z������ƁA���͒m���Ă���B\n\n[half]��
-�i�P�U�j�m���Ă���ƌ����Ă������炢�A�m�M���Ă���B
+＠007t
+（７）きっとこれからも、辛いことはある。\n\n[half]φ
+（１）あなたがそれを乗り越えられると、私は知っている。\n\n[half]φ
+（１６）知っていると言っていいぐらい、確信している。
 
-��007f
-�i�V�j�����Ƃ��ꂩ����A�h�����Ƃ͂���B\n\n[half]��
-�i�P�j���Ȃ�����������z������ƁA���͒m���Ă���B\n\n[half]��
-�i�P�U�j�m���Ă���ƌ����Ă������炢�A�m�M���Ă���B\n\n[half]��
-�i�O�j���������A���΂ɂ����B
+＠007f
+（７）きっとこれからも、辛いことはある。\n\n[half]φ
+（１）あなたがそれを乗り越えられると、私は知っている。\n\n[half]φ
+（１６）知っていると言っていいぐらい、確信している。\n\n[half]φ
+（０）私がいつも、そばにいるよ。
 
 
 
-��008x
+＠008x
 Iatikan ahikot iietian, iatiroko ikot ettad uoradura. Urietiki irigak, ottik, ottuz.
 
-��008t
-�i�P�j���������Ƃ��͋����Ă����A�{�肽���Ƃ������Ă��邾�낤�B\n\n[half]��
-�i�O�j�����Ă������A�����ƁA�����ƁB
+＠008t
+（１）泣きたいときは泣いていい、怒りたいときだってあるだろう。\n\n[half]φ
+（０）生きている限り、きっと、ずっと。
 
-��008f
-�i�P�j���������Ƃ��͋����Ă����A�{�肽���Ƃ������Ă��邾�낤�B\n\n[half]��
-�i�O�j���܂�Ȃ���A���̑O�łȂ�B
+＠008f
+（１）泣きたいときは泣いていい、怒りたいときだってあるだろう。\n\n[half]φ
+（０）かまわないよ、私の前でなら。
 
 
 
-��009x
+＠009x
 Inatana etea, inuotnoh attakoy. Ahihsataw, arakorokok uos uomo.
 
-��009t
-�i�P�U�j���Ȃ��ɉ�āA�{���ɂ悩�����B\n\n[half]��
-���́A�S���炻���v���B
+＠009t
+（１６）あなたに会えて、本当によかった。\n\n[half]φ
+私は、心からそう思う。
 
-��009f
-�i�P�U�j���Ȃ��Əo������Ƃ��A�{���ɁA���ł��������B
+＠009f
+（１６）あなたと出会えたことが、本当に、今でも嬉しい。
 
 
 
-��010x
+＠010x
 Onetebus owiagen ureanak ahotok, ottik ianiked. Omederos, uriki owotok edianemay.
 
-��010t
-�i�V�j���ׂĂ̊肢�������邱�Ƃ́A�����Ƃł��Ȃ��B\n\n[half]��
-�i�P�U�j����ł��A�����邱�Ƃ���߂Ȃ��ŁB
+＠010t
+（７）すべての願いを叶えることは、きっとできない。\n\n[half]φ
+（１６）それでも、生きることをやめないで。
 
-��010f
-�i�V�j���ׂĂ̊肢�������邱�Ƃ́A�����Ƃł��Ȃ��B\n\n[half]��
-�i�P�U�j����ł��A���ɂł��邱�ƂȂ牽�����āA���Ă����悤�B
+＠010f
+（７）すべての願いを叶えることは、きっとできない。\n\n[half]φ
+（１６）それでも、私にできることなら何だって、してあげよう。
 
 
 
-��011x
+＠011x
 Oniesnij imi etnan, iihsadat aheatok ottik ian. Arakad ahimi agatana iietemik.
 
-��011t
-�i�O�j�l���̈Ӗ��Ȃ�āA�����������͂����Ɩ����B\n\n[half]��
-������Ӗ��͂��Ȃ������߂Ă����B
+＠011t
+（０）人生の意味なんて、正しい答えはきっと無い。\n\n[half]φ
+だから意味はあなたが決めていい。
 
-��011f
-�i�O�j���Ȃ��ɉ�����Ƃ������ƁA���̎��̐��U�̈Ӗ����B
+＠011f
+（０）あなたに会えたことがきっと、この私の生涯の意味だ。
 
 
 
-��012x
+＠012x
 Agatana aranumozon, ahihsataw ottuz inabos oyuri. Etihsos, agatana aranumozon. Owihsataw etio ineam ednnusus.
 
-��012t
-�i�P�U�j���Ȃ����]�ނȂ�A���͂����Ƒ��ɂ����B\n\n[half]��
-�����āA���Ȃ����]�ނȂ�B\n\n[half]��
-����u���đO�ɐi��ŁB
+＠012t
+（１６）あなたが望むなら、私はずっと側にいるよ。\n\n[half]φ
+そして、あなたが望むなら。\n\n[half]φ
+私を置いて前に進んで。
 
-��012f
-�i�P�R�j���Ȃ����]�ނȂ�A���͂����Ƒ��ɂ����B\n\n[half]��
-���Ȃ����]�ނȂ�A���܂ł��B
+＠012f
+（１３）あなたが望むなら、私はずっと側にいるよ。\n\n[half]φ
+あなたが望むなら、いつまでも。
 
 
-��013x
+＠013x
 Ometihsuod aberekihsibas, onatubam onaru arorua on inakan, owihsataw ednoy.
 
-��013t
-�i�P�U�j�ǂ����Ă��₵����΁A�ق̗��̃I�[�����̒��ɁA�����Ă�ŁB
+＠013t
+（１６）どうしても寂しければ、瞼の裏のオーロラの中に、私を呼んで。
 
-��013f
-�i�O�j�ǂ����Ă��₵����΁A���̂��Ƃ��v���o���āB\n\n[half]��
-�i�P�U�j���̎����A���܂ł����ɂ��邩��B
+＠013f
+（０）どうしても寂しければ、私のことを思い出して。\n\n[half]φ
+（１６）この私が、いつまでも側にいるから。
 
 
 
-��014x
+＠014x
 Agomerad, akusti, laog ow ureakum. Agami onihsataw eros ahonan omuoyihsuod arakian? Owustijij ietih urus ahiromust ian. Oderek, anikoo ahiakuok, oyadnian.
 
-��014t
-�i�P�V�j�N�����A�����A�S�[�����}����B\n\n[half]��
-�������̂���Ȃ̂́A�ǂ����悤���Ȃ�����H\n\n[half]��
-�i�X�j������ے肷�����͂Ȃ��B\n\n[half]��
-�i�O�j����ǁA�傫�Ȍ���́A�����񂾂�B
+＠014t
+（１７）誰もが、いつか、ゴールを迎える。\n\n[half]φ
+今が私のそれなのは、どうしようもないから？\n\n[half]φ
+（９）事実を否定するつもりはない。\n\n[half]φ
+（０）けれど、大きな後悔は、無いんだよ。
 
-��014f
-�i�P�V�j�N�����A�����A�S�[�����}����B\n\n[half]��
-�i�X�j������ے肷�����͂Ȃ��B\n\n[half]��
-\![anim,pause,1]�c�c�i�P�R�j�\�Ȃ�A���܂ł����āA�ꏏ�ɋ����������B
-
-
+＠014f
+（１７）誰もが、いつか、ゴールを迎える。\n\n[half]φ
+（９）事実を否定するつもりはない。\n\n[half]φ
+\![anim,pause,1]……（１３）可能なら、いつまでだって、一緒に居たかった。
 
 
-��015x
+
+
+＠015x
 Onakoh agerad uod akurietti, oweros inorihsagian otorihs iatii ianahedon. Oderek, arakad, agatana uod iomo, uod akiatihs, ow edianerusaw.
 
-��015t
-�i�O�j���̒N���ǂ������Ă��邩�A�����̂�ɂ���ƌ��������̂ł͂Ȃ��B\n\n[half]��
-����ǁA������A���Ȃ����ǂ��v���A�ǂ����������A��Y��Ȃ��ŁB
+＠015t
+（０）他の誰がどう言っているか、それを蔑ろにしろと言いたいのではない。\n\n[half]φ
+けれど、だから、あなたがどう思い、どうしたいか、を忘れないで。
 
-��015f
-�i�X�j���̒N���ǂ������Ă��邩�A����΂���Ɏ����Ȃ��ŁB\n\n[half]��
-�i�P�U�j�s���Ȃ�A���̎��̈��̂��Ƃ������A�l���Ă���΂����B
+＠015f
+（９）他の誰がどう言っているか、そればかりに囚われないで。\n\n[half]φ
+（１６）不安なら、この私の愛のことだけを、考えていればいい。
 
 
 
-��016x
+＠016x
 Ihsakihs, xxxx ahuokik iesnak eraresas attakan een. Inannna ihcugoo atiatat eninon. Ayahayi, iihsakuzah.
 
-��016t
-�i�X�j�������A���������@�\�͊����������Ȃ������˂��B\n\n[half]��
-�i�P�R�j����Ȃɑ���@�����̂ɂˁB\n\n[half]��
-����͂�A�p���������B
+＠016t
+（９）しかし、◆◆◆◆機構は完成させられなかったねえ。\n\n[half]φ
+（１３）あんなに大口叩いたのにね。\n\n[half]φ
+いやはや、恥ずかしい。
 
-��016f
-�i�X�j�������A���������@�\�͊����������Ȃ������˂��B\n\n[half]��
-�i�P�R�j����Ȃɑ���@�����̂ɂˁB
+＠016f
+（９）しかし、◆◆◆◆機構は完成させられなかったねえ。\n\n[half]φ
+（１３）あんなに大口叩いたのにね。
 
 
 
-��017x
+＠017x
 Otassas nokkek etihs abeko oyattakoy. Onnikoy igustikih akot attadukar inuor.
 
-��017t
-�i�P�R�j�������ƌ������Ă����΂悩������B\n\n[half]��
-�a���̈����p���Ƃ��A�y�������낤�ɁB
+＠017t
+（１３）さっさと結婚しておけばよかったよ。\n\n[half]φ
+預金の引き継ぎとか、楽だったろうに。
 
-��017f
-�i�X�j�������ƌ������Ă����΂悩������B\n\n[half]��
-�i�O�j������ł��A����H\n\n[half]��
-�i�P�R�j�c�c��k����B
+＠017f
+（９）さっさと結婚しておけばよかったよ。\n\n[half]φ
+（０）今からでも、する？\n\n[half]φ
+（１３）……冗談だよ。
 
 
 
-��018x
+＠018x
 Lived hsif on imihsas, odihci iaruk etebat abeko attakoy aanak. Omed annna oniran owonom... urebat...? Abereduy akotnnan etturan, arasoan euqsetorg akianaj...
 
-��018t
-�i�R�j�f�r���t�B�b�V���̎h�g�A��x���炢�H�ׂĂ����Ηǂ��������Ȃ��B\n\n[half]��
-�i�V�j�ł�����ȃi���̂��̂�\![anim,pause,1]�c�c\![anim,resume,1]�H�ׂ�\![anim,pause,1]�c�c�H\![anim,resume,1]\n\n[half]��
-�i�T�j䥂ł�΂Ȃ�Ƃ��Ȃ���āA�Ȃ�����O���e�X�N����Ȃ���\![anim,pause,1]�c�c�B
+＠018t
+（３）デビルフィッシュの刺身、一度くらい食べておけば良かったかなあ。\n\n[half]φ
+（７）でもあんなナリのものを\![anim,pause,1]……\![anim,resume,1]食べる\![anim,pause,1]……？\![anim,resume,1]\n\n[half]φ
+（５）茹でればなんとかなるって、なおさらグロテスクじゃないか\![anim,pause,1]……。
 
-��018f
-�i�R�j�f�r���t�B�b�V���̎h�g�A��x���炢�H�ׂĂ����Ηǂ��������Ȃ��B\n\n[half]��
-�i�V�j�ł�����ȃi���̂��̂�\![anim,pause,1]�c�c\![anim,resume,1]�H�ׂ�\![anim,pause,1]�c�c�H\![anim,resume,1]\n\n[half]��
-�i�T�j䥂ł�΂Ȃ�Ƃ��Ȃ���āA�Ȃ�����O���e�X�N����Ȃ���\![anim,pause,1]�c�c�B
+＠018f
+（３）デビルフィッシュの刺身、一度くらい食べておけば良かったかなあ。\n\n[half]φ
+（７）でもあんなナリのものを\![anim,pause,1]……\![anim,resume,1]食べる\![anim,pause,1]……？\![anim,resume,1]\n\n[half]φ
+（５）茹でればなんとかなるって、なおさらグロテスクじゃないか\![anim,pause,1]……。
 
 
 
-��019x
+＠019x
 Etiki eruk. Etiuniki eruk. Eros edekad ii. Ahiakies, ahahsuohs, ettadusti arakota, agajies uremik adonom.
 
-��019t
-�i�O�j�����Ă���B���������Ă���B\n\n[half]��
-�i�P�U�j���ꂾ���ł����B\n\n[half]��
-�i�P�j�����́A���҂́A�������Čォ��A���҂����߂���̂��B
+＠019t
+（０）生きてくれ。生き抜いてくれ。\n\n[half]φ
+（１６）それだけでいい。\n\n[half]φ
+（１）正解は、勝者は、いつだって後から、生者が決めるものだ。
 
-��019f
-�i�O�j�����Ă���B���������Ă���B\n\n[half]��
-�i�P�j�����́A���҂́A�������Čォ��A���҂����߂���̂��B\n\n[half]��
-�i�T�j���҂ɁA�����������́A�����񂾂�B
+＠019f
+（０）生きてくれ。生き抜いてくれ。\n\n[half]φ
+（１）正解は、勝者は、いつだって後から、生者が決めるものだ。\n\n[half]φ
+（５）死者に、物を言う口は、無いんだよ。
 
 
 
-��020x
+＠020x
 Etihsos. aberiked, ureagnnak owotok, edianemarika. Ahatana, atana onnihsij amasuo oyadnan. ...Ihsataw ahin, attakaniked adotok.
 
-��020t
-�i�R�j�����āB�ł���΁A�l���邱�Ƃ��A���߂Ȃ��ŁB\n\n[half]��
-���Ȃ��́A���Ȃ����g�̉��l�Ȃ񂾂�B\n\n[half]��
-\![anim,pause,1]�c�c\![anim,resume,1]�i�P�T�j���ɂ́A�o���Ȃ��������Ƃ��B
+＠020t
+（３）そして。できれば、考えることを、諦めないで。\n\n[half]φ
+あなたは、あなた自身の王様なんだよ。\n\n[half]φ
+\![anim,pause,1]……\![anim,resume,1]（１５）私には、出来なかったことだ。
 
-��020f
-�i�R�j�����āB�ł���΁A�l���邱�Ƃ��A���߂Ȃ��ŁB\n\n[half]��
-���Ȃ��́A���Ȃ����g�̉��l�Ȃ񂾂�B
+＠020f
+（３）そして。できれば、考えることを、諦めないで。\n\n[half]φ
+あなたは、あなた自身の王様なんだよ。
 
 
 
-��021x
+＠021x
 Iasnet ettonad erasayosemoh omet, onnnan ominihsat attakanaran. Otakerad etebaruk uraedeu ototok, onihsataw iatihs owotok akuriked akuod ahot, onusteb adihsanah.
 
-��021t
-�i�T�j�V�˂��̂��ĖJ�߂��₳��Ă��A���̑����ɂ��Ȃ�Ȃ������B\n\n[half]��
-�N���Ɣ�ׂď�ł��邱�ƂƁA���̂��������Ƃ��o���邩�ǂ����Ƃ́A�ʂ̘b���B
+＠021t
+（５）天才だのって褒めそやされても、何の足しにもならなかった。\n\n[half]φ
+誰かと比べて上であることと、私のしたいことを出来るかどうかとは、別の話だ。
 
-��021f
-�i�T�j�N���Ɣ�ׂď�ł��邱�ƂƁA���̂��������Ƃ��o���邩�ǂ����Ƃ́A�ʂ̘b���B\n\n[half]��
-�i�P�U�j���Ȃ��Əo������Ƃ��A���͊�Ղ��Ǝv����A�{���ɁB
+＠021f
+（５）誰かと比べて上であることと、私のしたいことを出来るかどうかとは、別の話だ。\n\n[half]φ
+（１６）あなたと出会えたことが、私は奇跡だと思うよ、本当に。
 
 
 
-��022x
+＠022x
 Ogihs etnnan ahonom ominan ian, ot ahihsataw enatti. Omami onihsataw aheagnnak ettawak agiani, agatana iatijnihs aran, iietijnihs. Urusuos agotok, uriki ineust onuran aran.
 
-��022t
-�i�O�j����Ȃ�Ă��͉̂��������A�Ǝ��͌������ˁB\n\n[half]��
-�i�X�j�������̍l���͕ς���Ă��Ȃ����A���Ȃ����M�������Ȃ�A�M���Ă����B\n\n[half]��
-�i�O�j�������邱�Ƃ��A�������ɂȂ�̂Ȃ�B
+＠022t
+（０）死後なんてものは何も無い、と私は言ったね。\n\n[half]φ
+（９）今も私の考えは変わっていないが、あなたが信じたいなら、信じていい。\n\n[half]φ
+（０）そうすることが、生きる杖になるのなら。
 
-��022f
-�i�P�R�j����̐��E�ŁA�����ꏏ�ɂȂ��Ƃ��Ă��B\n\n[half]��
-�i�P�U�j����́A���𐶂������Ă���A���B
+＠022f
+（１３）死後の世界で、いつか一緒になれるとしても。\n\n[half]φ
+（１６）それは、今を生き抜いてから、だ。
 
 
 
-��023x
+＠023x
 Okabat aan. Onera aginan akonii, iniust attakanarakaw. Ikkas inem etimihs ettamihs, ottohc iati.
 
-��023t
-�i�P�Q�j�����ȁ[�B�i�R�j�A���̉��������̂��A���ɂ킩��Ȃ������B\n\n[half]��
-�i�V�j�������ڂɐ��݂Ă��܂��āA������ƒɂ��B
+＠023t
+（１２）煙草なー。（３）アレの何がいいのか、ついにわからなかった。\n\n[half]φ
+（７）さっき目に染みてしまって、ちょっと痛い。
 
-��023f
-�i�P�Q�j�����ȁ[�B�i�R�j�A���̉��������̂��A���ɂ킩��Ȃ������B\n\n[half]��
-�i�V�j�ڂɐ��݂邾��H
+＠023f
+（１２）煙草なー。（３）アレの何がいいのか、ついにわからなかった。\n\n[half]φ
+（７）目に染みるだろ？
 
 
 
-��024x
+＠024x
 Uom ominokod, "ihsataw" ah oyiani. Onok onimaget, "onok ihsataw" ot. Ayatana, onakoh onakerad ukoik adekad.
 
-��024t
-�i�P�U�j�����ǂ��ɂ��A�u���v�́A���Ȃ���B\n\n[half]��
-���̎莆�́A�u���̎��v�ƁB\n\n[half]��
-���Ȃ���A���̒N���̋L���������B
+＠024t
+（１６）もうどこにも、「私」は、居ないよ。\n\n[half]φ
+この手紙の、「この私」と。\n\n[half]φ
+あなたや、他の誰かの記憶だけだ。
 
-��024f
-�i�P�R�j�����A�ǂ��ɂ��u���v�����Ȃ��Ƃ��Ă��B\n\n[half]��
-�i�P�U�j�����ɁA�u���̎��v�́A�����B
+＠024f
+（１３）もう、どこにも「私」が居ないとしても。\n\n[half]φ
+（１６）ここに、「この私」は、居るよ。
 
 
 
-��025x
+＠025x
 Omerok onuhssi ustoknnas in onuran anak...? Akianaran.
 
-��025t
-�i�O�j��������̎U���ɂȂ�̂���\![anim,pause,1]�c�c�H\![anim,resume,1]\n\n[half]��
-�i�T�j�Ȃ�Ȃ����B
+＠025t
+（０）これも一種の散骨になるのかな\![anim,pause,1]……？\![anim,resume,1]\n\n[half]φ
+（５）ならないか。
 
-��025f
-�i�O�j��������̎U���ɂȂ�̂���\![anim,pause,1]�c�c�H\![anim,resume,1]\n\n[half]��
-�i�T�j�Ȃ�Ȃ����B\n\n[half]��
-�i�P�U�j����ς�A���Ȃ��ƈꏏ�������B
+＠025f
+（０）これも一種の散骨になるのかな\![anim,pause,1]……？\![anim,resume,1]\n\n[half]φ
+（５）ならないか。\n\n[half]φ
+（１６）やっぱり、あなたと一緒がいい。
 
 
 
-��026x
+＠026x
 Onatana owiaki uokak etihs, inikesuoh etihs inim urekust, agon onemuy ustotih attad.
 
-��026t
-�i�P�R�j���Ȃ��̈�D�����H���āA��΂ɂ��Đg�ɂ���A�̂����̂ЂƂ������B
+＠026t
+（１３）あなたの遺灰を加工して、宝石にして身につける、のが夢のひとつだった。
 
-��026f
-�i�P�R�j���Ȃ��̈�D�����H���āA��΂ɂ��Đg�ɂ���A�̂����̂ЂƂ������B\n\n[half]��
-�c�c���߂ĕ��������āH�@���R����A���܁A���߂Č��������́B
+＠026f
+（１３）あなたの遺灰を加工して、宝石にして身につける、のが夢のひとつだった。\n\n[half]φ
+……初めて聞いたって？　当然だよ、いま、初めて言ったもの。
 
 
 
-��027x
+＠027x
 Anigihsuf inotok, ahuhuoyk ukattam adnnian. ...Igihsuf ahed akian, "onok ihsataw" ah inatana atiodot arakadnn.
 
-��027t
-�i�O�j�s�v�c�Ȃ��ƂɁA���|�͑S�������񂾁B\n\n[half]��
-\![anim,pause,1]�c�c\![anim,resume,1]�s�v�c�ł͂Ȃ����A�u���̎��v�͂��Ȃ��ɓ͂����񂾂���B
+＠027t
+（０）不思議なことに、恐怖は全く無いんだ。\n\n[half]φ
+\![anim,pause,1]……\![anim,resume,1]不思議ではないか、「この私」はあなたに届いたんだから。
 
-��027f
-�i�P�R�j�{���͕|����A���Ȃ��ɖY����邱�Ƃ��B\n\n[half]��
-\![anim,pause,1]�c�c\![anim,resume,1]�i�P�U�j����ł��A�u���̎��v�́A���Ȃ��̍K����]�ށB
+＠027f
+（１３）本当は怖いよ、あなたに忘れられることが。\n\n[half]φ
+\![anim,pause,1]……\![anim,resume,1]（１６）それでも、「この私」は、あなたの幸せを望む。
 
 
 
-��028x
+＠028x
 Inarihcos, ioriahc onimaasuk agnabak ihsom etiodot arati, owakan inuzim nubohs etihs otureruk iihseru. Ubnez, inokabimog eteri ettarom adubuojiad. ...Aratim umaru anarak?
 
-��028t
-�i�V�j������ɁA���F�����҂݂̊��������͂��Ă�����A���������ɏ������Ă����Ɗ������B\n\n[half]��
-�S���A���ݔ��ɓ���Ă�����đ��v���B\n\n[half]��
-\![anim,pause,1]�c�c\![anim,resume,1]�i�P�Q�j������A���ނ���ȁH
+＠028t
+（７）そちらに、茶色い草編みの鞄がもし届いていたら、中を見ずに処分してくれると嬉しい。\n\n[half]φ
+全部、ごみ箱に入れてもらって大丈夫だ。\n\n[half]φ
+\![anim,pause,1]……\![anim,resume,1]（１２）見たら、恨むからな？
 
-��028f
-�i�V�j������ɁA���F�����҂݂̊��������͂��Ă�����A���������ɏ������Ă���B\n\n[half]��
-�S���A���ݔ��ɓ���Ă�����đ��v���B
+＠028f
+（７）そちらに、茶色い草編みの鞄がもし届いていたら、中を見ずに処分してくれ。\n\n[half]φ
+全部、ごみ箱に入れてもらって大丈夫だ。
 
 
 
-��029x
+＠029x
 Orihsum, iihseru asiarug. Agihsataw ukoykkes iniket, inatana etihs urerarega agotok, ustotih, adnnatta.
 
-��029t
-�ނ���A���������炢���B\n\n[half]��
-�i�P�U�j�����ϋɓI�ɁA���Ȃ��ɂ��Ă������邱�Ƃ��A�ЂƂA�������񂾁B
+＠029t
+むしろ、嬉しいぐらいさ。\n\n[half]φ
+（１６）私が積極的に、あなたにしてあげられることが、ひとつ、あったんだ。
 
-��029f
-�ނ���A���������炢���B\n\n[half]��
-�i�P�U�j�����ϋɓI�ɁA���Ȃ��ɂ��Ă������邱�Ƃ�����A�Ƃ������Ƃ��B
+＠029f
+むしろ、嬉しいぐらいさ。\n\n[half]φ
+（１６）私が積極的に、あなたにしてあげられることがある、ということが。
 
 
 
-��030x
+＠030x
 Uos, onnnan omimi ian. Agihsataw uom iani omotok, onatana nozies omin, imihsanak omin, ibokoroy omin, imihsukin omin, ia omin. Oderek inakihsat, ubnnez, iaznnos etihs uri. Etihs ati. Ahihsataw, owatana, etihsia ati. Etihsia uri.
 
-��030t
-�����A���̈Ӗ����Ȃ��B\n\n[half]��
-�i�P�V�j�����������Ȃ����Ƃ��A���Ȃ��̐����ɂ��A�߂��݂ɂ��A��тɂ��A�����݂ɂ��A���ɂ��B\n\n[half]��
-�i�O�j����Ǌm���ɁA�S���A���݂��Ă���B���Ă����B\n\n[half]��
-�i�P�j���́A���Ȃ����A�����Ă����B\![anim,pause,1]�c�c\![anim,resume,1]�i�O�j�����Ă���B
+＠030t
+そう、何の意味もない。\n\n[half]φ
+（１７）私がもう居ないことも、あなたの生存にも、悲しみにも、喜びにも、憎しみにも、愛にも。\n\n[half]φ
+（０）けれど確かに、全部、存在している。していた。\n\n[half]φ
+（１）私は、あなたを、愛していた。\![anim,pause,1]……\![anim,resume,1]（０）愛している。
 
-��030f
-�����ƁA�Ӗ��͂���B\n\n[half]��
-�i�P�V�j�����������Ȃ����Ƃ��A���Ȃ��̐����ɂ��A�߂��݂ɂ��A��тɂ��A�����݂ɂ��A���ɂ��B\n\n[half]��
-�i�P�j���̎��́A���Ȃ����A\![anim,pause,1]�c�c\![anim,resume,1]�i�O�j�����Ă���B
+＠030f
+きっと、意味はある。\n\n[half]φ
+（１７）私がもう居ないことも、あなたの生存にも、悲しみにも、喜びにも、憎しみにも、愛にも。\n\n[half]φ
+（１）この私は、あなたを、\![anim,pause,1]……\![anim,resume,1]（０）愛している。
