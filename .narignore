@@ -1,0 +1,17 @@
+.git
+.github
+.gitignore
+.gitattributes
+md5buildignore.txt
+.narignore
+.updateignore
+developer_options.txt
+updates2.dau
+updates.txt
+profile
+var
+satori_savedata*
+satori_savebackup*
+yaya_variable.cfg
+*.bak
+build

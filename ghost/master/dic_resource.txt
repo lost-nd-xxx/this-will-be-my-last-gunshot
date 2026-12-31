@@ -1,0 +1,16 @@
+＃リソース・オーナードローメニュー
+
+＠sakura.recommendbuttoncaption
+配布元/連絡先
+
+＊sakura.recommendsites
+配布元
+https://lnx.flop.jp/
+
+＊sakura.recommendsites
+連絡先
+https://lnx.flop.jp/form/postmail.html
+
+＊sakura.recommendsites
+更新履歴
+https://github.com/lost-nd-xxx/this-will-be-my-last-gunshot/releases

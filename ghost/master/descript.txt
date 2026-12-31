@@ -11,3 +11,5 @@ kero.name,-
 
 shiori,satori.dll
 icon,lg.ico
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/this-will-be-my-last-gunshot/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/this-will-be-my-last-gunshot
