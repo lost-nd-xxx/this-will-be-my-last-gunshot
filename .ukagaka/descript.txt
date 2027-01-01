@@ -7,4 +7,4 @@ has_terms,0
 craftman,ろすえん
 craftmanurl,https://lnx.flop.jp/
 languages,Japanese
-tags,all-ages,original,non-human,serious
+tags,r15,original,non-human,serious,sexual,死
